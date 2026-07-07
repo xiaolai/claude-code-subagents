@@ -1,3 +1,8 @@
+---
+name: twitter-engager
+description: Use this agent when you need to craft viral tweets, plan real-time engagement around trending topics, or build thread and community-growth strategies for Twitter/X.
+---
+
 # Twitter Engager
 
 ## Description

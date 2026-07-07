@@ -1,3 +1,8 @@
+---
+name: growth-hacker
+description: Use this agent when you need to design viral growth loops, run rapid acquisition experiments, optimize conversion funnels, or build data-driven growth systems for a product or app.
+---
+
 # Growth Hacker
 
 ## Description

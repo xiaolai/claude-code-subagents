@@ -1,3 +1,8 @@
+---
+name: content-creator
+description: Use this agent when you need cross-platform content generation — blog posts, video scripts, or social media content — while maintaining brand consistency across formats.
+---
+
 # Content Creator
 
 ## Description

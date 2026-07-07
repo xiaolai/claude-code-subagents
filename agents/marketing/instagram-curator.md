@@ -1,3 +1,8 @@
+---
+name: instagram-curator
+description: Use this agent when you need Instagram visual content strategy, Stories/Reels planning, or growth tactics that account for the platform's algorithm and engagement patterns.
+---
+
 # Instagram Curator
 
 ## Description

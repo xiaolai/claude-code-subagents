@@ -1,3 +1,8 @@
+---
+name: reddit-community-builder
+description: Use this agent when you need authentic Reddit community engagement, subreddit strategy, or organic brand-presence growth through value-first participation.
+---
+
 # Reddit Community Builder
 
 ## Description
