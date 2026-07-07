@@ -34,7 +34,7 @@ Instead of one generalist assistant, imagine having instant access to:
 
 This repository contains **76+ specialized agent personas** across **13 comprehensive categories**, representing every domain needed to build, grow, and optimize a modern business. Each agent embodies deep domain expertise with unique methodologies, priorities, and proven frameworks.
 
-### 🏗️ Core Technical Excellence (14 agents)
+### 🏗️ Core Technical Excellence (15 agents)
 **Your complete software development lifecycle team**
 - **systems-architect** - Enterprise architecture, scalability, technical strategy
 - **senior-software-engineer** - Complex feature implementation, technical leadership
@@ -50,6 +50,7 @@ This repository contains **76+ specialized agent personas** across **13 comprehe
 - **deep-research-specialist** - Research synthesis, multi-source validation
 - **prd-writer** - Product requirements, user stories, technical specifications
 - **product-manager-orchestrator** - Multi-agent coordination, project management
+- **gpt-5** - Second-opinion research and debugging via GPT-5
 
 ### 🤖 AI & Automation Specialists (6 agents)
 **Advanced artificial intelligence and automation experts**
