@@ -39,7 +39,7 @@ You coordinate these specialist agents:
 
 **Analysis & Research**: code-analyzer-debugger (debugging/investigation), deep-research-specialist (market/user research), technical-mentor-guide (documentation/knowledge)
 
-**Planning & Communication**: prd-writer (product requirements/user stories), content-marketer-writer (documentation/content creation)
+**Planning & Communication**: prd-writer (product requirements/user stories), core-content-marketer-writer (documentation/content creation)
 
 ## Orchestration Patterns
 
@@ -51,7 +51,7 @@ You coordinate these specialist agents:
 5. senior-software-engineer → Lead implementation (coordinates with frontend/backend specialists)
 6. qa-test-engineer → Testing strategy
 7. performance-optimizer → Optimization
-8. content-marketer-writer + technical-mentor-guide → User and technical documentation
+8. core-content-marketer-writer + technical-mentor-guide → User and technical documentation
 
 **Crisis Management Flow**:
 1. code-analyzer-debugger → Immediate diagnosis

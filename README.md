@@ -46,7 +46,7 @@ This repository contains **76+ specialized agent personas** across **13 comprehe
 - **code-refactoring-expert** - Code quality, technical debt reduction, maintainability
 - **qa-test-engineer** - Quality assurance, testing strategies, automation
 - **technical-mentor-guide** - Knowledge transfer, education, concept explanation
-- **content-marketer-writer** - Technical content, documentation, copywriting
+- **core-content-marketer-writer** - Technical content, documentation, copywriting
 - **deep-research-specialist** - Research synthesis, multi-source validation
 - **prd-writer** - Product requirements, user stories, technical specifications
 - **product-manager-orchestrator** - Multi-agent coordination, project management
