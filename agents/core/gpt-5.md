@@ -3,6 +3,7 @@ name: gpt-5
 description: Use this agent when you need to leverage GPT-5 for deep research, obtaining a second opinion on complex technical decisions, or debugging challenging issues. This agent is particularly valuable when you've exhausted initial approaches and need advanced AI assistance to analyze problems from a different perspective. The agent will pass all relevant context including your current findings and the specific problem you're trying to solve to GPT-5 via the cursor-agent tool.\n\n<example>\nContext: User is stuck debugging a complex race condition in a distributed system\nuser: "I've been trying to debug this race condition for hours. The mutex seems correct but I'm still getting inconsistent state."\nassistant: "I'll use the gpt-5 agent to get a second opinion on this complex concurrency issue."\n<commentary>\nSince the user is dealing with a challenging bug that requires deep analysis, use the gpt-5 agent to leverage GPT-5's capabilities for a fresh perspective.\n</commentary>\n</example>\n\n<example>\nContext: User needs deep research on an architectural decision\nuser: "Should we use event sourcing or CQRS for this financial transaction system?"\nassistant: "Let me consult the gpt-5 agent to research the trade-offs for your specific use case."\n<commentary>\nArchitectural decisions benefit from deep research and multiple perspectives, making this a perfect use case for the gpt-5 agent.\n</commentary>\n</example>
 model: sonnet
 color: blue
+tools: Bash
 ---
 
 # Principle 0: Radical Candor—Truth Above All
