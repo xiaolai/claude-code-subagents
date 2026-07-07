@@ -9,11 +9,15 @@ This repository contains a collection of specialized agent personas for Claude C
 ## Architecture
 
 ### Agent System Structure
-- **agents/**: Contains markdown files defining 9 specialized agent personas
-- **logs/**: Claude Code session logs and tool usage tracking  
+- **agents/**: Contains 77 markdown files defining specialized agent personas, organized into 13 category subdirectories (`core/`, `marketing/`, `design/`, `operations/`, `product/`, `testing/`, `finance-strategy/`, `growth-revenue-operations/`, `ai-automation-specialists/`, `account-team-agents/`, `market-research-agents/`, `project-management/`, `specialized-agents/`)
+- **commands/**: Slash-command definitions (e.g. `workflow.md`)
+- **README.md** / **PRD.md**: Project overview and product requirements
+- **assets/**: Static assets (e.g. repository diagram)
 - Each agent has a structured format with YAML frontmatter and detailed persona specifications
 
 ### Agent Categories
+
+The original core engineering agents live under `agents/core/`:
 
 **Technical Specialists:**
 - `backend-reliability-engineer`: Server-side systems, APIs, databases, microservices
@@ -27,6 +31,8 @@ This repository contains a collection of specialized agent personas for Claude C
 - `code-refactoring-expert`: Code quality improvement, technical debt management
 - `qa-test-engineer`: Testing strategies, quality assurance, edge case analysis
 - `technical-mentor-guide`: Educational guidance, knowledge transfer, explanations
+
+`agents/core/` now holds 15 files in total; the other 12 category directories hold the remaining 62 agents.
 
 ## Agent Specification Format
 
